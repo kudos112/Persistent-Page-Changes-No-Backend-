@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Persistent Page Changes (No Backend)",
+  "version": "1.0.0",
+  "description": "Persist per-site DOM rules in website storage so changes can be restored after uninstall/reinstall. Includes element picker, export/import.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "Persistent Page Changes",
+    "default_popup": "popup/popup.html"
+  },
+  "options_page": "options/options.html",
+  "background": {
+    "service_worker": "sw.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

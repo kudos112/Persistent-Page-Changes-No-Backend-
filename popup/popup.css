@@ -1,0 +1,32 @@
+:root { color-scheme: light; }
+body { margin: 0; font: 13px/1.35 system-ui, -apple-system, Segoe UI, Roboto, Arial; background: #f6f7fb; }
+.wrap { width: 360px; padding: 12px; }
+header { margin-bottom: 10px; }
+.title { font-weight: 700; font-size: 14px; }
+.sub { color: #5b6472; font-size: 12px; margin-top: 4px; }
+.card { background: #fff; border-radius: 12px; padding: 12px; box-shadow: 0 1px 8px rgba(0,0,0,.06); margin-bottom: 10px; }
+.row { margin-bottom: 10px; }
+.between { display:flex; align-items:center; justify-content:space-between; gap: 12px; }
+label { display:block; font-weight:600; margin-bottom: 4px; }
+input, select { width: 100%; box-sizing: border-box; border: 1px solid #d7dbe3; border-radius: 10px; padding: 8px 10px; outline: none; }
+input:focus, select:focus { border-color: #4f46e5; }
+.selectorRow { display:flex; gap: 8px; align-items:center; }
+.selectorRow input { flex:1; }
+.btn { border: 1px solid #d7dbe3; background: #fff; border-radius: 10px; padding: 8px 10px; cursor: pointer; }
+.btn:hover { border-color: #b9bfcc; }
+.btn.primary { background: #4f46e5; color: #fff; border-color: #4f46e5; }
+.btn.primary:hover { filter: brightness(0.95); }
+.btn.danger { background: #fff; border-color: #ef4444; color: #ef4444; }
+.hint { color:#6b7280; font-size: 11px; margin-top: 6px; }
+.actions { display:flex; gap: 8px; }
+.status { margin-top: 8px; font-size: 12px; color: #111827; }
+.status.bad { color: #b91c1c; }
+.rules { margin-top: 10px; display:flex; flex-direction: column; gap: 8px; }
+.rule { border: 1px solid #edf0f5; border-radius: 12px; padding: 10px; }
+.ruleTop { display:flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+.pill { display:inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px; background:#eef2ff; color:#3730a3; }
+.sel { margin-top: 6px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; color:#374151; word-break: break-all; }
+.val { margin-top: 6px; font-size: 12px; color:#111827; }
+.smallBtn { border: 1px solid #d7dbe3; background:#fff; border-radius: 10px; padding: 6px 8px; cursor:pointer; font-size: 12px; }
+.foot { margin-top: 10px; font-size: 12px; }
+.foot a { color: #4f46e5; text-decoration: none; }

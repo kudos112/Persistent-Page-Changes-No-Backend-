@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Persistent Page Changes</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="title">Persistent Page Changes</div>
+        <div class="sub">No backend. Rules are saved per-site in the website’s localStorage.</div>
+      </header>
+
+      <section class="card">
+        <div class="row">
+          <label>Action</label>
+          <select id="action">
+            <option value="hide">Hide element</option>
+            <option value="text">Replace text</option>
+            <option value="classAdd">Add CSS class</option>
+          </select>
+        </div>
+
+        <div class="row">
+          <label>Selector</label>
+          <div class="selectorRow">
+            <input id="selector" placeholder="e.g. #header .banner" />
+            <button id="pick" class="btn">Pick</button>
+          </div>
+          <div class="hint">Tip: click “Pick” then click any element on the page (Esc to cancel).</div>
+        </div>
+
+        <div class="row" id="valueRow">
+          <label>Value</label>
+          <input id="value" placeholder="Text or class name (depends on action)" />
+        </div>
+
+        <div class="actions">
+          <button id="save" class="btn primary">Save Rule</button>
+          <button id="refresh" class="btn">Refresh List</button>
+        </div>
+
+        <div id="status" class="status"></div>
+      </section>
+
+      <section class="card">
+        <div class="row between">
+          <div>
+            <div class="h2">Rules on this site</div>
+            <div class="hint" id="siteInfo"></div>
+          </div>
+          <button id="clear" class="btn danger">Clear</button>
+        </div>
+
+        <div id="rules" class="rules"></div>
+
+        <div class="foot">
+          <a href="../options/options.html" target="_blank">Open Export/Import</a>
+        </div>
+      </section>
+    </div>
+
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>

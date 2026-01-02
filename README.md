@@ -58,4 +58,3 @@ This extension demonstrates a practical technique to **restore page-modification
 
 ## License
 MIT
-# Persistent-Page-Changes-No-Backend-

@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Persistent Page Changes — Export/Import</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Export / Import (Per-Site Rules)</h1>
+      <p class="muted">
+        Rules are stored in the website’s localStorage to survive extension uninstall/reinstall.
+        Use export/import as a portable backup.
+      </p>
+
+      <div class="card">
+        <h2>Export current site rules</h2>
+        <div class="row">
+          <label>Site URL</label>
+          <input id="url" placeholder="https://example.com" />
+          <div class="hint">Paste a URL for the site you want to export from.</div>
+        </div>
+        <div class="actions">
+          <button id="export" class="btn primary">Export JSON</button>
+        </div>
+        <pre id="exportPreview" class="pre"></pre>
+      </div>
+
+      <div class="card">
+        <h2>Import rules into a site</h2>
+        <div class="row">
+          <label>Target site URL</label>
+          <input id="importUrl" placeholder="https://example.com" />
+          <div class="hint">Paste the site URL where you want to import the rules.</div>
+        </div>
+        <div class="row">
+          <label>JSON</label>
+          <textarea id="json" rows="10" placeholder='Paste JSON exported from this extension'></textarea>
+        </div>
+        <div class="actions">
+          <button id="import" class="btn primary">Import & Apply</button>
+        </div>
+        <div id="status" class="status"></div>
+      </div>
+
+      <div class="card">
+        <h2>How it works</h2>
+        <ol>
+          <li>Your content script saves rules to the website’s <code>localStorage</code>.</li>
+          <li>Website storage remains even after extension uninstall.</li>
+          <li>On reinstall, visiting the site automatically re-applies rules.</li>
+        </ol>
+      </div>
+    </div>
+
+    <script type="module" src="./options.js"></script>
+  </body>
+</html>
